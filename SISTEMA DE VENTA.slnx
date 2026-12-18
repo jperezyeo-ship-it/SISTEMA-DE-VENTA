@@ -1,0 +1,13 @@
+<Solution>
+  <Project Path="00 base/A- BASE.csproj" Id="f00e799c-5f46-46e2-b8bb-3a2a4f7b9958" />
+  <Project Path="1 VENTA/C- MENU.csproj" Id="860593d2-0798-44f5-af81-645d9dc7b7ce" />
+  <Project Path="2 VENTA/D- VENTA.csproj" Id="e71885b5-fda4-4f11-a6d8-2db4b19062ff" />
+  <Project Path="2 VENTA_CREDITO/E- VENTA_CREDITO.csproj" Id="abd7426c-1e48-47cd-9dc8-2b8991790afb" />
+  <Project Path="3 PRODUCTOS/F- PRODUCTOS.csproj" Id="4e8a5ac9-1e71-4173-81dd-06e179d9dd9c" />
+  <Project Path="4 COMPRAS/G- COMPRAS.csproj" Id="0c749b3f-c344-460d-8580-95e3eece784a" />
+  <Project Path="4 COMPRAS_PROVEEDOR/H- COMPRAS_PROVEEDOR.csproj" Id="1d564699-aa64-4dff-8441-0706aa0b80c2" />
+  <Project Path="5 INVENTARIO/I- INVENTARIO.csproj" Id="21ce4edd-6e3e-4b81-8dba-84dcd239d0f3" />
+  <Project Path="6 CREDITO/J- CREDITO.csproj" Id="73993a73-0f94-4a7d-bdb0-2ee9ee352cdf" />
+  <Project Path="7 CORTE CAJA/K- CORTE CAJA.csproj" Id="4570750d-f5cf-4483-a5fc-e26362fde646" />
+  <Project Path="SISTEMA DE VENTA/B- SISTEMA DE VENTA.csproj" Id="7a8184c3-a9f8-4e4a-94bb-eb5a8064374e" />
+</Solution>
